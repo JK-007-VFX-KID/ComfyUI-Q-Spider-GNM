@@ -1,10 +1,10 @@
-Markdown
-[web/assets/banner.jpeg]
 <div align="center">
+  <img src="web/assets/banner.jpeg" alt="Q-Spider GNM Banner" width="100%" />
+  <br /><br />
   <img src="web/assets/q_spider_logo.png" alt="Q-Spider GNM Logo" width="110" />
   <h1>Q-Spider GNM (ComfyUI)</h1>
   <p><strong>Studio-ready facial performance capture for VFX — powered by <a href="https://github.com/google/GNM">Google GNM</a> (Apache 2.0).</strong></p>
-  <p>EXR / Video → Facial Track &amp; Solve Vault (<code>.qsp</code>) → Interactive 3D Orbit Viewport → Versioned Exports for <strong>Nuke 17, Blender, Maya &amp; Unreal Engine</strong>.</p>
+  <p>EXR / Video → Facial Track & Solve Vault (<code>.qsp</code>) → Interactive 3D Orbit Viewport → Versioned Exports for <strong>Nuke 17, Blender, Maya & Unreal Engine</strong>.</p>
 </div>
 
 ## Features in v0.1 (First Public Release)
