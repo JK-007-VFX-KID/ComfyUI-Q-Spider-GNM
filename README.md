@@ -8,6 +8,8 @@
 </div>
 
 ## Features in v0.1 (First Public Release)
+## Workflow Overview
+[web/assets/workflow_graph.png]
 - **Solve Vault (`3b. Solve Vault`)**: Saves solved `gnm_sequence` tracks directly inside your shot folder (`<shot_root>/<shot_name>/vault/<shot_name>_<version_tag>.qsp`) with a pulsing **Q-Spider logo status badge**, live dropdown version picker, and **`+ Minor` / `+ Major`** buttons. Reload old solves in **~0.2 seconds** instead of re-tracking.
 - **Real Interactive 3D Orbit Viewport (`4b. Expression Editor & Finder`)**: HTML5 `<canvas>` 3D renderer with **natural orbit drag**, zoom, **Solid / Wire** toggle, and semantic coloring (studio blue skin, off-white sclera, ice-blue iris, dark limbal ring, black pupil, ivory teeth, coral tongue).
 - **68-Channel OpenXR Expression Editor**: Live draggable sliders (`0.00×`–`3.00×`), live effective peak readout, **per-row `↺` reset**, region filters, and peak-frame jump. *(Note: sliders drive the exact exported OpenXR 68 curves; 3D viewport flex is an approximate live preview because Google's GNM forward model doesn't ship an OpenXR→vertex inverse rig.)*
