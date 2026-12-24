@@ -1,3 +1,4 @@
+[web/assets/banner.jpeg]
 <div align="center">
   <img src="web/assets/q_spider_logo.png" alt="Q-Spider GNM Logo" width="110" />
   <h1>Q-Spider GNM (ComfyUI)</h1>
